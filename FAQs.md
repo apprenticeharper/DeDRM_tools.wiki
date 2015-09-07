@@ -1,9 +1,9 @@
 # Where can I find out more about ebook Formats and DRM Removal Tools?
-•This post explains the various ebook formats and DRM schemes. A guide for the perplexed.
-•This post describes how to install and use the DeDRM plugin for calibre.
-•This post gives the information you need to use the Windows DeDRM application which doesn’t need calibre.
-•This post gives the same information for the Mac OS X DeDRM application.
-•This  post has links to downloading a zip archive of all the tools, as well as a comments area for asking questions.
+* This post explains the various ebook formats and DRM schemes. A guide for the perplexed.
+* This post describes how to install and use the DeDRM plugin for calibre.
+* This post gives the information you need to use the Windows DeDRM application which doesn’t need calibre.
+* This post gives the same information for the Mac OS X DeDRM application.
+* This  post has links to downloading a zip archive of all the tools, as well as a comments area for asking questions.
 
 # Getting and Using the Tools
 
@@ -28,18 +28,17 @@ This is why we strongly recommend renaming the tools_vX.X.X.zip archive (after e
 You have an old version of the plugin for Barnes & Noble ePubs installed. Make sure you remove all of the old versions of the plugins after installing the new all-in-one DeDRM plugin.
 
 ### How do I remove the old plugins?
-•Open calibre
-•Select the menu “Preferences/Change calibre behavior”
-•Select “Plugins” (on the bottom row, green jigsaw-puzzle button)
-•Check the check box “Show only user installed plugins”
-•Click on the “>” arrow in the line: “> File type plugins”
-•For each old plugin in turn, ◦Click on the plugin to select it
-◦Click on the remove plugin button
-◦Click on OK button in the confirmation dialog
-◦If there are more to delete, click on the “>” arrow in the line: “> File type plugins” to re-open the list.
-
-•Click “Apply” (top left of dialog)
-•Click “Close” (bottom right of dialog)
+* Open calibre
+* Select the menu “Preferences/Change calibre behavior”
+* Select “Plugins” (on the bottom row, green jigsaw-puzzle button)
+* Check the check box “Show only user installed plugins”
+* Click on the “>” arrow in the line: “> File type plugins”
+* For each old plugin in turn, ◦Click on the plugin to select it
+* * Click on the remove plugin button
+* * Click on OK button in the confirmation dialog
+* * If there are more to delete, click on the “>” arrow in the line: “> File type plugins” to re-open the list.
+* Click “Apply” (top left of dialog)
+* Click “Close” (bottom right of dialog)
 
 ## I have installed the calibre plugin, but my books still have DRM. When I try to view or convert my books, calibre says they have DRM.
 
@@ -78,8 +77,8 @@ If you cannot read the ebook on your current device or installed software, the t
 Barnes and Noble changed the way they generate the decryption key for their DRMed ebooks starting in late 2014, with all accounts apparently being switched over to the new scheme by the end of March 2015.
 
 There are currently two ways to get a decryption key for your Barnes & Noble (nook) ebooks:
-1.Install Nook Study (Windows download, Macintosh download), and download your ebooks through that. The DeDRM tools v6.2.0 or later will pick up the decryption key from the Nook Study log files automatically.
-2.Enter your Barnes & Noble account email address and password into the configuration dialog.  The DeDRM tools v6.2.2 or later will use this information to retrieve the decryption key from the B&N servers.  The email address and password will not be stored.
+1. Install Nook Study (Windows download, Macintosh download), and download your ebooks through that. The DeDRM tools v6.2.0 or later will pick up the decryption key from the Nook Study log files automatically.
+1. Enter your Barnes & Noble account email address and password into the configuration dialog.  The DeDRM tools v6.2.2 or later will use this information to retrieve the decryption key from the B&N servers.  The email address and password will not be stored.
 
 ## I have installed the calibre plugin, and the book is not already in calibre, but the DRM does not get removed. It is a Kindle book.
 
@@ -90,21 +89,21 @@ If this book is from an eInk Kindle, you must enter the serial number into the c
 If this book is from Kindle for Mac or Kindle for PC, you must have the Kindle Software installed on the same computer as your copy of calibre.
 
 If the book is from Kindle for PC or Kindle for Mac and you think you are doing everything right, and you are getting this message, it is possible that the files containing the encryption key aren’t quite in the format the tools expect. To try to fix this:
-1.Deregister Kindle for PC(Mac) from your Amazon account.
-2.Uninstall Kindle for PC(Mac)
-3.Delete the Kindle for PC(Mac) preferences •PC: Delete the directory [home folder]\AppData\Local\Amazon (it might be hidden) and [home folder]\My Documents\My Kindle Content
-•Mac: Delete the directory [home folder]/Library/Application Support/Kindle/and/or [home folder]/Library/Containers/com.amazon.Kindle/Data/Library/Application Support/Kindle/ (one or both may be present and should be deleted)
-
-4.Reinstall Kindle for PC(Mac)
-5.re-register Kindle for PC(Mac) with your Amazon account
-6.Download the ebook again. Do not use the files you have downloaded previously.
+1. Deregister Kindle for PC(Mac) from your Amazon account.
+1. Uninstall Kindle for PC(Mac)
+1. Delete the Kindle for PC(Mac) preferences
+* PC: Delete the directory [home folder]\AppData\Local\Amazon (it might be hidden) and [home folder]\My Documents\My Kindle Content
+* Mac: Delete the directory [home folder]/Library/Application Support/Kindle/and/or [home folder]/Library/Containers/com.amazon.Kindle/Data/Library/Application Support/Kindle/ (one or both may be present and should be deleted)
+1. Reinstall Kindle for PC(Mac)
+1 .re-register Kindle for PC(Mac) with your Amazon account
+1. .Download the ebook again. Do not use the files you have downloaded previously.
 
 ## Some of my books had their DRM removed, but some still say that they have DRM and will not convert.
 
 There are several possible reasons why only some books get their DRM removed.
-•You still don’t have the DRM removal tools working correctly, but some of your books didn’t have DRM in the first place.
-•You added your books to calibre in large batches. For some unknown reason, sometimes calibre stops using the plugin after a while on a single import. Delete the books that still have DRM and import them into calibre in batches of twenty.
-•Kindle only: It is a Topaz format book and contains some coding that the tools do not understand. You will need to get a log of the deDRM attempt, and then send the book and the PID (shown in the log) for the book to Apprentice Alf, so that the tools can be updated.
+* You still don’t have the DRM removal tools working correctly, but some of your books didn’t have DRM in the first place.
+* You added your books to calibre in large batches. For some unknown reason, sometimes calibre stops using the plugin after a while on a single import. Delete the books that still have DRM and import them into calibre in batches of twenty.
+* Kindle only: It is a Topaz format book and contains some coding that the tools do not understand. You will need to get a log of the deDRM attempt, and then send the book and the PID (shown in the log) for the book to Apprentice Alf, so that the tools can be updated.
 
 If you are still having problems with particular books, you will need to create a log of the DRM removal attempt for one of the problem books, and post that in a comment.
 
