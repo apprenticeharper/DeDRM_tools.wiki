@@ -1,27 +1,17 @@
-# Where can I find out more about ebook Formats and DRM Removal Tools?
-* This post explains the various ebook formats and DRM schemes. A guide for the perplexed.
-* This post describes how to install and use the DeDRM plugin for calibre.
-* This post gives the information you need to use the Windows DeDRM application which doesn’t need calibre.
-* This post gives the same information for the Mac OS X DeDRM application.
-* This  post has links to downloading a zip archive of all the tools, as well as a comments area for asking questions.
-
-# Getting and Using the Tools
+# Getting, Installing and Using the Tools
 
 ## I can’t get the tools to work on my rented or library ebooks.
-
 Support for removing DRM from rented or library ebooks is not provided.
 
 ## I am trying to install the calibre plugin, but calibre keeps on saying that the plugin is invalid.
-
-You might be trying to add the tools archive. The tools archive is not a calibre plugin. It is a collection of various DRM removal tools which includes calibre plugin. You must unzip the archive, and install the calibre plugin from a folder called “DeDRM_calibre_plugin” in the unzipped archive.
+You might be trying to add the tools archive (e.g. DeDRM_tools_6.3.4a.zip) instead of the plugin. The tools archive is not a calibre plugin. It is a collection of various DRM removal tools which includes calibre plugin. You must unzip the archive, and install the calibre plugin (DeDRM_plugin.zip) from a folder called “DeDRM_calibre_plugin” in the unzipped archive.
 
 ## I’ve fully unzipped the tools archive, but I can’t find the calibre plugin when I try to add them to calibre. I use Windows.
+You should select the zip file that is in the “DeDRM_calibre_plugin” folder, not any files inside the plugin’s zip archive. Make sure you are selecting from the tools folder that you created when you right unzipped the tools archive and not selecting a file inside the still-zipped tools archive.
 
-You should select the zip file that is in the “DeDRM_calibre_plugin” folder, not any files inside the plugin’s zip archive. Make sure you are selecting from the tools folder that you created when you right clicked and selected “Extract All…” on the tools zip archive and not selecting a file inside the still-zipped tools archive.
+(The problem is that Windows will allow apps to browse inside zip archives without needing to unzip them first. If there are zip archives inside the main zip archives, Windows will show them as unzipped as well. So what happens is people will unzip the DeDRM_tools_X.X.X.zip to a folder, but when using calibre they will actually navigate to the still zipped file by mistake and cannot tell they have done so because they do not have file extensions showing. So to the unwary Windows user, it appears that the zip archive was unzipped and that everything inside it was unzipped as well so there is no way to install the plugins.
 
-(The problem is that Windows will allow apps to browse inside zip archives without needing to unzip them first. If there are zip archives inside the main zip archives, Windows will show them as unzipped as well. So what happens is people will unzip the tools_vX.X.X.zip to create the tools_vX.X.X folder but when using calibre they will actually navigate to the still zipped file by mistake and cannot tell they have done so because they do not have file extensions showing. So to the unwary Windows user, it appears that the zip archive was unzipped and that everything inside it was unzipped as well so there is no way to install the plugins.
-
-This is why we strongly recommend renaming the tools_vX.X.X.zip archive (after extracting its contents) to tools_zip_vX.X.X.zip. If people do that, they are less likely to navigate to the wrong location from inside calibre.)
+This is why we strongly recommend renaming the DeDRM_tools_X.X.X.zip archive (after extracting its contents) to DeDRM_tools_zip_X.X.X.zip. If people do that, they are less likely to navigate to the wrong location from inside calibre.)
 
 ## I have installed the calibre plugins, but now I get an error “Plugin not configured! Decryption unsuccessful. This may be the first time you’ve used this plugin (or the first time since upgrading this plugin). You’ll need to open the customization dialog (Preferences->Plugins->File type plugins).”
 
@@ -41,15 +31,12 @@ You have an old version of the plugin for Barnes & Noble ePubs installed. Make s
 * Click “Close” (bottom right of dialog)
 
 ## I have installed the calibre plugin, but my books still have DRM. When I try to view or convert my books, calibre says they have DRM.
-
 The DRM only gets removed when the ebook is imported into calibre. If the book is already in calibre, you must delete the book from calibre and import the ebook again. It is not enough to just import the book again: calibre will discard the newly imported DRM-free version as a duplicate, leaving only the original DRMed version.
 
 ## I have installed the calibre plugin or I am trying to use one of the other tools, but I don’t know where my ebooks are stored.
-
 Your ebooks are stored on your computer or on your ebook reader. You need to find them to be able to remove the DRM. If they are on your reader, you should be able to locate them easily. On your computer it’s not so obvious. Here are the default locations.
 
 ### Macintosh
-
 Navigating from your home folder,
 
 Kindle ebooks are in either Library/Application Support/Kindle/My Kindle Content or Documents/My Kindle Content or Library/Containers/com.amazon.Kindle/Data/Library/Application Support/Kindle/My Kindle Content, depending on your version of Kindle for Mac.
@@ -57,7 +44,6 @@ Kindle ebooks are in either Library/Application Support/Kindle/My Kindle Content
 Adobe Digital Editions ebooks are in Documents/Digital Editions
 
 ### Windows
-
 Navigating from your My Documents folder
 
 Kindle ebooks are in My Kindle Content
@@ -67,7 +53,6 @@ Adobe Digital Editions ebooks are in My Digital Editions
 Mobipocket Reader ebooks are in My ebooks
 
 ## I have installed the calibre plugin, and the book is not already in calibre, but the DRM does not get removed.
-
 You must use the exact file that is used by your ebook reading software or hardware. See the previous question on where to find your ebook files. Do not use an old copy you have that you can no longer read.
 
 If you cannot read the ebook on your current device or installed software, the tools will certainly not be able to remove the DRM. Download a fresh copy that does work with your current device or installed software.
