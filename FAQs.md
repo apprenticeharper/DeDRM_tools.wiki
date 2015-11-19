@@ -24,10 +24,11 @@ You have an old version of the plugin for Barnes & Noble ePubs installed. Make s
 * Select “Plugins” (on the bottom row, green jigsaw-puzzle button)
 * Check the check box “Show only user installed plugins”
 * Click on the “>” arrow in the line: “> File type plugins”
-* For each old plugin in turn, ◦Click on the plugin to select it
-* * Click on the remove plugin button
-* * Click on OK button in the confirmation dialog
-* * If there are more to delete, click on the “>” arrow in the line: “> File type plugins” to re-open the list.
+* For each old plugin in turn,
+* + Click on the plugin to select it
+* + Click on the remove plugin button
+* + Click on OK button in the confirmation dialog
+* + If there are more to delete, click on the “>” arrow in the line: “> File type plugins” to re-open the list.
 * Click “Apply” (top left of dialog)
 * Click “Close” (bottom right of dialog)
 
