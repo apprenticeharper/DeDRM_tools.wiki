@@ -5,7 +5,7 @@ Right here at github. Just go to the [releases page](https://github.com/apprenti
 # Installing the Tools
 ## The calibre plugin
 ### I am trying to install the calibre plugin, but calibre keeps on saying that the plugin is invalid.
-You might be trying to add the tools archive (e.g. DeDRM_tools_6.3.4a.zip) instead of the plugin. The tools archive is not a calibre plugin. It is a collection of various DRM removal tools which includes calibre plugin. You must unzip the archive, and install the calibre plugin (DeDRM_plugin.zip) from a folder called “DeDRM_calibre_plugin” in the unzipped archive.
+You might be trying to add the tools archive (e.g. DeDRM_tools_6.3.4a.zip) instead of the plugin. The tools archive is not a calibre plugin. It is a collection of various DRM removal tools which includes the calibre plugin. You must unzip the archive, and install the calibre plugin (DeDRM_plugin.zip) from a folder called “DeDRM_calibre_plugin” in the unzipped archive.
 
 ### I’ve fully unzipped the tools archive, but I can’t find the calibre plugin when I try to add them to calibre. I use Windows.
 You should select the zip file that is in the “DeDRM_calibre_plugin” folder, not any files inside the plugin’s zip archive. Make sure you are selecting from the tools folder that you created when you right unzipped the tools archive and not selecting a file inside the still-zipped tools archive.
