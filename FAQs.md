@@ -14,25 +14,6 @@ You should select the zip file that is in the “DeDRM_calibre_plugin” folder,
 
 This is why we strongly recommend renaming the DeDRM_tools_X.X.X.zip archive (after extracting its contents) to DeDRM_tools_zip_X.X.X.zip. If people do that, they are less likely to navigate to the wrong location from inside calibre.)
 
-### I have installed the calibre plugins, but now I get an error “Plugin not configured! Decryption unsuccessful. This may be the first time you’ve used this plugin (or the first time since upgrading this plugin). You’ll need to open the customization dialog (Preferences->Plugins->File type plugins).”
-
-You have an old version of the plugin for Barnes & Noble ePubs installed. Make sure you remove all of the old versions of the plugins after installing the new all-in-one DeDRM plugin.
-
-### How do I remove the old plugins?
-* Open calibre
-* Select the menu “Preferences/Change calibre behavior”
-* Select “Plugins” (on the bottom row, green jigsaw-puzzle button)
-* Check the check box “Show only user installed plugins”
-* Click on the “>” arrow in the line: “> File type plugins”
-* For each old plugin in turn
-    + Click on the plugin to select it
-    + Click on the remove plugin button
-    + Click on OK button in the confirmation dialog
-    + If there are more to delete, click on the “>” arrow in the line: “> File type plugins” to re-open the list.
-* Click “Apply” (top left of dialog)
-* Click “Close” (bottom right of dialog)
-
-
 # Using the Tools
 
 ## I can’t get the tools to work on my rented or library ebooks.
@@ -65,15 +46,6 @@ Adobe Digital Editions ebooks are in My Digital Editions
 ## I have installed the calibre plugin, and the book is not already in calibre, but the DRM does not get removed.
 You must use the exact file that is used by your ebook reading software or hardware. See the previous question on where to find your ebook files. Do not use an old copy you have that you can no longer read.
 If you cannot read the ebook on your current device or installed software, the tools will certainly not be able to remove the DRM. Download a fresh copy that does work with your current device or installed software.
-
-## I have installed the calibre plugins and the book is not already in calibre, but the DRM does not get removed. It is a Barnes & Noble (nook) ebook.
-Barnes and Noble changed the way they generate the decryption key for their DRMed ebooks starting in late 2014, with all accounts apparently being switched over to the new scheme by the end of March 2015.
-
-There are currently two ways to get a decryption key for your Barnes & Noble (nook) ebooks:
-
-1. Install Nook Study (Windows download, Macintosh download), and download your ebooks through that. The DeDRM tools v6.2.0 or later will pick up the decryption key from the Nook Study log files automatically.
-
-1. Enter your Barnes & Noble account email address and password into the configuration dialog.  The DeDRM tools v6.2.2 or later will use this information to retrieve the decryption key from the B&N servers.  The email address and password will not be stored.
 
 ## I have installed the calibre plugin, and the book is not already in calibre, but the DRM does not get removed. It is a Kindle book.
 If you are on Windows 8 and using the Windows 8 AppStore Kindle app, you must download and install the Kindle for PC application directly from the Amazon website. The tools do not work with the Windows 8 AppStore Kindle app.
@@ -114,20 +86,6 @@ Mostly likely, this is a book downloaded from Amazon directly to one of the newe
 ## Do the tools work on books from Kobo?
 If you use the Kobo desktop application for Mac or PC, install the obok plugin. This will import and remove the DRM from your Kobo books, and is the easiest method for Kobo ebooks.
 
-Alternatively, for most boooks Kobo allows you to use Adobe Digital Editions. Once you have installed ADE, you must authorise it with an Adobe ID. (Failing to do that will link your DRMed ebooks to this particular installation of ADE, instead of to an ID that can be used with any new installation.) Do this before you try getting any DRMed ebooks loaded into Adobe Digital Editions. (Help menu/Authorize Computer… Choose Adobe ID for “ebook Vendor” and enter your Adobe ID and password. Adobe ID is usually your email address, and is free to register for with Adobe.)
-
-OK, so now you have installed ADE and authorised it with an Adobe ID.
-
-Your Kobo books are available online in your Kobo library at http://www.kobobooks.com/library/reading.html
-
-Some are DRM free and have a blue button “DOWNLOAD EPUB”.
-
-Some are Adobe DRM eubs and have a blue button “ADOBE DRM EPUB”
-
-Clicking on the “ADOBE DRM EPUB” button downloads a ‘.acsm’ file. This is a link file used by Adobe Digital Editions to download the actual ePub, and it is at this point that the DRM gets applied for your installation of Adobe Digital Editions. Make sure your ADE is authorised to your Adobe ID before doing this next step.
-
-Right-click on the ‘.acsm’ file and select Adobe Digital Edition to open it. It will open Adobe Digital Editions, and your ePub will download. See Where are my ebooks? to find the location of the downloaded ADE ePub. You can now use whichever of the ADE DRM removal tools is most convenient for you on this file to obtain your DRM-free ePub.
-
 ## I cannot solve my problem the DeDRM plugin, and now I need to ‘post a log’. How do I do that?
 
 Remove the DRMed book from calibre. Click the Preferences drop-down menu and choose 'Restart in debug mode'. Once calibre has re-started, import the problem ebook. Now close calibre. A log will appear that you can copy and paste into a comment at Apprentice Alf's blog.
@@ -149,32 +107,15 @@ The tools only remove the DRM. No attempt is made to remove any personally ident
 
 Most Amazon Kindle ebooks are Mobipocket format ebooks, or the new KF8 format. However, some are in a format known as Topaz. The Topaz format is only used by Amazon. A Topaz ebook is a collections of glyphs and their positions on each page tagged with some additional information from that page including OCRed text (Optical Character Recognition generated Text) to allow searching, and some additional layout information. Each page of a Topaz ebook is effectively a description of an image of that page. To convert a Topaz ebook to another format is not easy as there is not a one-to-one mapping between glyphs and characters/fonts. To account for this, two different formats are generated by the DRM removal software. The first is an html description built from the OCRtext and images stored in the Topaz file (HTMLZ). This format is easily reflowed but may suffer from typical OCRtext errors including typos, garbled text, missing italics, missing bolds, etc. The second format uses the glyph and position information to create an accurate scalable vector graphics (SVG) image of each page of the book that can be viewed in web browsers that support svg images (Safari, Firefox 4 or later, etc). Additional conversion software can be used to convert these SVG images to an image only PDF file. The DeDRM and Kindlebooks tools from this site provide both versions of the Topaz ebook so that the user can choose which one to use. The K4MobiDeDRM plugin only produces the html version of the ebook. The html version can be manually cleaned up and spell checked and then converted using Sigil/calibre to epubs, mobi ebooks, and etc.
 
-## I’ve bought Mobipocket ebooks from an on-line retailer without having to enter the PID of my copy of Mobipocket Reader, and I can read them in Mobipocket Reader. But when I try to convert them to another format, calibre says that they have DRM, but the tools say they don’t contain a PIDs, and I should open them in Mobipocket Reader. What’s going wrong?
-
-The books are downloaded without a PID, but still encrypted. Opening them in Mobipocket Reader causes Mobipocket Reader to create a copy of the ebook that contains with the Mobipocket Reader’s PID. This copy is stored in the My ebooks folder in your My Documents folder. It’s this copy that you must use with the DRM removal tools.
-
 ## Are the tools open source? How can I be sure they are safe and not a trojan horse?
 
 All the DRM removal tools hosted here are almost entirely scripts of one kind or another: Python, Applescript or Windows Batch files. So they are inherently open source, and open to inspection by everyone who downloads them. The source for any compiled pieces are provided right inside the tools themselves.
-
-## I have an old encrypted PDF file that won’t open in Adobe Digital Editions, how can I remove the DRM?
-
-If your PDF ebooks cannot be read in Adobe Digital Editions, the tools here cannot help. They are probably encrypted using the Content Server 3 (or earlier) methods which Adobe no longer support, not even to allow conversion to Content Server 4 (AKA Adobe Digital Editions).
-
-See http://www.adobe.com/products/contentserver/migrate.html for more details.
-
-Adobe only allowed a nine month window (March-December 2009) for migration to Adobe Digital Editions after the Content Server 3 servers were discontinued.
-
-You might be able to find tools to remove the DRM from other sites, but there are several different old encryption schemes for PDF files, and I’m unfamiliar with them. Tetrachroma’s blog http://tetrachroma.wordpress.com/ might be a good starting point for Windows users, as he’s done a lot of work on some PDF DRM scheme called ‘File Open’.
 
 ## What ebooks do these tools work on?
 
 The tools linked from this blog remove DRM from PDF, ePub, kePub (Kobo), eReader, Kindle (Mobipocket, KF8, Print Replica and Topaz) format ebooks using Adobe Adept, Barnes & Noble, Amazon, Kobo and eReader DRM schemes.
 
 Note these tools do NOT ‘crack’ the DRM. They simply allow the book’s owner (and only the book’s owner) to use the encryption key information already stored someplace on their computer or device to decrypt the ebook in the same manner the official ebook reading software uses.
-
-Microsoft LIT format ebooks using Microsoft’s DRM scheme can have the DRM removed using ConvertLit from http://convertlit.com/.
-
 
 ## Why don’t the tools work with Kindle Fire ebooks?
 
