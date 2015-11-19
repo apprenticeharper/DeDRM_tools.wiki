@@ -1,19 +1,20 @@
-# Getting, Installing and Using the Tools
+# Getting the Tools
+## Where can I get the latest version of these free DRM removal tools?
+Right here at github. Just go to the [releases page](https://github.com/apprenticeharper/DeDRM_tools/releases) and download the latest zip archive of the tools, named DeDRM_tools_X.X.X.zip, where X.X.X is the version number. You do not need to download the Source Code archive.
 
-## I can’t get the tools to work on my rented or library ebooks.
-Support for removing DRM from rented or library ebooks is not provided.
-
-## I am trying to install the calibre plugin, but calibre keeps on saying that the plugin is invalid.
+# Installing the Tools
+## The calibre plugin
+### I am trying to install the calibre plugin, but calibre keeps on saying that the plugin is invalid.
 You might be trying to add the tools archive (e.g. DeDRM_tools_6.3.4a.zip) instead of the plugin. The tools archive is not a calibre plugin. It is a collection of various DRM removal tools which includes calibre plugin. You must unzip the archive, and install the calibre plugin (DeDRM_plugin.zip) from a folder called “DeDRM_calibre_plugin” in the unzipped archive.
 
-## I’ve fully unzipped the tools archive, but I can’t find the calibre plugin when I try to add them to calibre. I use Windows.
+### I’ve fully unzipped the tools archive, but I can’t find the calibre plugin when I try to add them to calibre. I use Windows.
 You should select the zip file that is in the “DeDRM_calibre_plugin” folder, not any files inside the plugin’s zip archive. Make sure you are selecting from the tools folder that you created when you right unzipped the tools archive and not selecting a file inside the still-zipped tools archive.
 
 (The problem is that Windows will allow apps to browse inside zip archives without needing to unzip them first. If there are zip archives inside the main zip archives, Windows will show them as unzipped as well. So what happens is people will unzip the DeDRM_tools_X.X.X.zip to a folder, but when using calibre they will actually navigate to the still zipped file by mistake and cannot tell they have done so because they do not have file extensions showing. So to the unwary Windows user, it appears that the zip archive was unzipped and that everything inside it was unzipped as well so there is no way to install the plugins.
 
 This is why we strongly recommend renaming the DeDRM_tools_X.X.X.zip archive (after extracting its contents) to DeDRM_tools_zip_X.X.X.zip. If people do that, they are less likely to navigate to the wrong location from inside calibre.)
 
-## I have installed the calibre plugins, but now I get an error “Plugin not configured! Decryption unsuccessful. This may be the first time you’ve used this plugin (or the first time since upgrading this plugin). You’ll need to open the customization dialog (Preferences->Plugins->File type plugins).”
+### I have installed the calibre plugins, but now I get an error “Plugin not configured! Decryption unsuccessful. This may be the first time you’ve used this plugin (or the first time since upgrading this plugin). You’ll need to open the customization dialog (Preferences->Plugins->File type plugins).”
 
 You have an old version of the plugin for Barnes & Noble ePubs installed. Make sure you remove all of the old versions of the plugins after installing the new all-in-one DeDRM plugin.
 
@@ -30,8 +31,17 @@ You have an old version of the plugin for Barnes & Noble ePubs installed. Make s
 * Click “Apply” (top left of dialog)
 * Click “Close” (bottom right of dialog)
 
+
+# Using the Tools
+
+## I can’t get the tools to work on my rented or library ebooks.
+Support for removing DRM from rented or library ebooks is not provided.
+
+## I've unzipped the tools, but what are all the different files, and how do I use them?
+Read the ReadMe files included in the tools folder. That's what they're for.
+
 ## I have installed the calibre plugin, but my books still have DRM. When I try to view or convert my books, calibre says they have DRM.
-The DRM only gets removed when the ebook is imported into calibre. If the book is already in calibre, you must delete the book from calibre and import the ebook again. It is not enough to just import the book again: calibre will discard the newly imported DRM-free version as a duplicate, leaving only the original DRMed version.
+The DRM only gets removed when the ebook is imported into calibre. If the book is already in calibre, by default calibre will discard the newly imported file. You can change this in calibre's Adding books preferences page (Automerge..../Overwrite....), so that newly imported files overwrite existing ebook formats. Then just re-import your books and the DRM-free versions will overwrite the DRMed versions while retaining your book's metadata.
 
 ## I have installed the calibre plugin or I am trying to use one of the other tools, but I don’t know where my ebooks are stored.
 Your ebooks are stored on your computer or on your ebook reader. You need to find them to be able to remove the DRM. If they are on your reader, you should be able to locate them easily. On your computer it’s not so obvious. Here are the default locations.
@@ -39,18 +49,17 @@ Your ebooks are stored on your computer or on your ebook reader. You need to fin
 ### Macintosh
 Navigating from your home folder,
 
-Kindle ebooks are in either Library/Application Support/Kindle/My Kindle Content or Documents/My Kindle Content or Library/Containers/com.amazon.Kindle/Data/Library/Application Support/Kindle/My Kindle Content, depending on your version of Kindle for Mac.
+Kindle for Mac ebooks are in either Library/Application Support/Kindle/My Kindle Content or Documents/My Kindle Content or Library/Containers/com.amazon.Kindle/Data/Library/Application Support/Kindle/My Kindle Content, depending on your version of Kindle for Mac.
 
 Adobe Digital Editions ebooks are in Documents/Digital Editions
 
 ### Windows
 Navigating from your My Documents folder
 
-Kindle ebooks are in My Kindle Content
+Kindle for PC ebooks are in My Kindle Content
 
 Adobe Digital Editions ebooks are in My Digital Editions
 
-Mobipocket Reader ebooks are in My ebooks
 
 ## I have installed the calibre plugin, and the book is not already in calibre, but the DRM does not get removed.
 You must use the exact file that is used by your ebook reading software or hardware. See the previous question on where to find your ebook files. Do not use an old copy you have that you can no longer read.
@@ -92,82 +101,35 @@ There are several possible reasons why only some books get their DRM removed.
 
 If you are still having problems with particular books, you will need to create a log of the DRM removal attempt for one of the problem books, and post that in a comment.
 
-## I didn’t use to have any problems with the tools and my Kindle ebooks, but now I’m getting .azw3 files instead of .mobi files.
-
-Amazon have introduced a new format, KF8, which the tools identify by giving the extension .azw3. Recent versions of calibre know about .azw3 files and can convert them to Mobipocket or ePub. To view .azw3 files with calibre it is necessary to tell calibre to use its internal viewer for .azw3 files in calibre Preferences/Change calibre behaviour/Behaviour/.
 
 ## Do the tools work on books from Kobo?
 
-Kobo uses Adobe Digital Editions encryption, but it also uses its own application and encryption system, so you might not have already installed Adobe Digital Editions. You must do so in order to get your Kobo books as DRM-free ePubs.
+If you use the Kobo desktop application ofr Mac or PC, install the obok plugin. This will import and remove the DRM from your Kobo books, and is the easiest method for Kobo ebooks.
 
-Once you have installed ADE, you must authorise it with an Adobe ID. Failing to do that will link your DRMed ebooks to this particular installation of ADE, instead of to an ID that can be used with any new installation. Do this before you try getting any DRMed ebooks loaded into Adobe Digital Editions. (Help menu/Authorize Computer… Choose Adobe ID for “ebook Vendor” and enter your Adobe ID and password. Adobe ID is usually your email address.)
+Alternatively, for most boooks Kobo allows you to use Adobe Digital Editions. Once you have installed ADE, you must authorise it with an Adobe ID. (Failing to do that will link your DRMed ebooks to this particular installation of ADE, instead of to an ID that can be used with any new installation.) Do this before you try getting any DRMed ebooks loaded into Adobe Digital Editions. (Help menu/Authorize Computer… Choose Adobe ID for “ebook Vendor” and enter your Adobe ID and password. Adobe ID is usually your email address, and is free to register for with Adobe.)
 
 OK, so now you have installed ADE and authorised it with an Adobe ID.
 
-Your Kobo books are all available in your Kobo library at http://www.kobobooks.com/library/reading.html
+Your Kobo books are available online in your Kobo library at http://www.kobobooks.com/library/reading.html
 
 Some are DRM free and have a blue button “DOWNLOAD EPUB”.
 
 Some are Adobe DRM eubs and have a blue button “ADOBE DRM EPUB”
 
-Clicking on the “ADOBE DRM EPUB” button downloads a ‘.acsm’ file. This is a link file used by Adobe Digital Editions to download the actual ePub, and it is at this point that the DRM gets applied for your installation of Adobe Digital Editions. Make sure your ADE is authorised to your Adobe ID before doing this next bit.
+Clicking on the “ADOBE DRM EPUB” button downloads a ‘.acsm’ file. This is a link file used by Adobe Digital Editions to download the actual ePub, and it is at this point that the DRM gets applied for your installation of Adobe Digital Editions. Make sure your ADE is authorised to your Adobe ID before doing this next step.
 
 Right-click on the ‘.acsm’ file and select Adobe Digital Edition to open it. It will open Adobe Digital Editions, and your ePub will download. See Where are my ebooks? to find the location of the downloaded ADE ePub. You can now use whichever of the ADE DRM removal tools is most convenient for you on this file to obtain your DRM-free ePub.
 
-## Do the tools work on books from Sony?
-
-Sony ebooks also rely on encryption from Adobe, and the way to remove the DRM is very similar to the Kobo situation. You should install and register Adobe Digital Editions in the same way, and you will be able to download ‘.acsm’ files in the same way, as described in the answer about Kobo ebooks above.
-
 ## I cannot solve my problem the DeDRM plugin, and now I need to ‘post a log’. How do I do that?
 
-On Windows, open a terminal/command window. (Start/Run… and then type ‘cmd’ (without the ‘’) as the program to run).
+Remove the DRMed book from calibre. Click the Preferences drop-down menu and choose 'Restart in debug mode'. Once calibre has re-started, import the problem ebook. Now close calibre. A log will appear that you can copy and paste into a comment at Apprentice Alf's blog.
 
-On Macintosh, open the Terminal application (in your Utilities folder).
+# I cannot solve my problem with one of the DeDRM applications, and now I need to ‘post a log’. How do I do that?
 
-On Linux open a command window. Hopefully all Linux users know how to do this on their system, as it varies.
+On Macintosh, the DeDRM application creates a log file on your desktop every time it is run. Copy the contents of that (it is a simple text file) and paste it into your comment at Apprentice Alf's blog.
 
-You should now have a text-based command-line window open. Make sure that calibre isn’t running.
+On Windows, the DeDRM application creates a log file in your home directory every time it is run. Copy the contents of that (it is a simple text file) and paste it into your comment at Apprentice Alf's blog.
 
-Now type in ‘calibre-debug -g’ (without the ‘’) and press return key. Calibre will launch in debug mode, and various diagnostic information will be written to the terminal window.
-
-Import the ebook into calibre. More information will be written to the terminal window.
-
-Now copy the output from the terminal window.
-
-On Windows, you must use the window menu (little icon at left of window bar) to select all the text and then to copy it.
-
-On Macintosh and Linux, just use the normal text select and copy commands.
-
-Paste the information into a comment describing your problem.
-
-## I cannot solve my problem with one of the DeDRM applications, and now I need to ‘post a log’. How do I do that?
-
-On Macintosh, the DeDRM application creates a log file on your desktop every time it is run. Copy the contents of that (it is a simple text file) and paste it into your comment.
-
-On Windows, the DeDRM application creates a log file in your home directory every time it is run. Copy the contents of that (it is a simple text file) and paste it into your comment.
-
-## Why don’t the tools work with Kindle Fire ebooks?
-
-The Kindle Fire is Android based unlike any of the earlier standalone Kindles and the current tools will not work with ebooks from Kindle Fire devices.
-
-Your only workaround is to install Kindle for PC or Kindle for Mac and use books from there instead.
-
-## Why doesn’t the UDID of my iOS device work for my Kindle for iOS ebooks?
-
-Unfortunately, for most people, the tools no longer work with ebooks from the Kindle for iOS application. The is because Apple no longer allows applications to use the UDID, and so Amazon can’t get access to it.
-
-Some long-term users of the iOS application may find it still works, because Amazon still have a note of their UDID from before the ban came into operation. New installations definitely won’t work.
-
-Your only workaround is to install Kindle for PC or Kindle for Mac and use books from there instead.
-
-## Do the tools work on books from the Apple iBooks Store?
-
-Books from Apple’s iBooks Store use a variant of Apple’s Fairplay DRM and therefore the tools in the main tools archive will not work with these ebooks. The only tools known to work for these books is Requiem version 3.3.6 by Brahms. See this post for more details.
-
-## I’ve got the tools archive and I’ve read all the FAQs but I still can’t install the tools and/or the DRM removal doesn’t work
-•Read the ReadMe_First.txt file in the top level of the tools archive
-•Read the ReadMe file in the folder of the tools you want to use.
-•If you still can’t remove the DRM, ask in the comments on the most recent post in this blog, reporting the error as precisely as you can, what platform you use, what tool you have tried, what errors you get, and what versions you are using. If the problem happens when running one of the tools, post a log (see previous questions on how to do this).
 
 # General Questions
 
@@ -199,13 +161,30 @@ You might be able to find tools to remove the DRM from other sites, but there ar
 
 ## What ebooks do these tools work on?
 
-The tools linked from this blog remove DRM from PDF, EPUB, eReader, Mobipocket, KF8, Print Replica and Topaz format ebooks using Adobe Adept, Barnes & Noble, Amazon and eReader DRM schemes.
+The tools linked from this blog remove DRM from PDF, ePub, kePub (Kobo), eReader, Kindle (Mobipocket, KF8, Print Replica and Topaz) format ebooks using Adobe Adept, Barnes & Noble, Amazon, Kobo and eReader DRM schemes.
 
 Note these tools do NOT ‘crack’ the DRM. They simply allow the book’s owner (and only the book’s owner) to use the encryption key information already stored someplace on their computer or device to decrypt the ebook in the same manner the official ebook reading software uses.
 
 Microsoft LIT format ebooks using Microsoft’s DRM scheme can have the DRM removed using ConvertLit from http://convertlit.com/.
 
-Apple’s Fairplay DRM scheme, used on most ebooks bought at Apple’s iBookstore can have the DRM removed using Requiem. See my post Apple and ebooks: iBookstore DRM and how to remove it for more details and links.
+
+## Why don’t the tools work with Kindle Fire ebooks?
+
+Because no-one's found out how to remove the DRM from ebooks from Kindle Fire devices yet. The workaround is to install Kindle for PC or Kindle for Mac and use books from there instead.
+
+## Why don't the tools work with Kindle for iOS ebooks?
+
+Amazon changed the way the key was generated for Kindle for iOS books, and the tools can no longer find the key. The workaround is to install Kindle for PC or Kindle for Mac and use books from there instead.
+
+## Why don't the tools work on books from the Apple iBooks Store?
+
+Apple regularly change the details of their DRM and so the tools in the main tools archive will not work with these ebooks. Apple’s Fairplay DRM scheme can be removed using Requiem if the appropriate version of iTunes can still be installed and used. See the post Apple and ebooks: iBookstore DRM and how to remove it for more details and links.
+
+
+## I’ve got the tools archive and I’ve read all the FAQs but I still can’t install the tools and/or the DRM removal doesn’t work
+•Read the ReadMe_First.txt file in the top level of the tools archive
+•Read the ReadMe file in the folder of the tools you want to use.
+•If you still can’t remove the DRM, ask in the comments on the most recent post in this blog, reporting the error as precisely as you can, what platform you use, what tool you have tried, what errors you get, and what versions you are using. If the problem happens when running one of the tools, post a log (see previous questions on how to do this).
 
 ## Who wrote these scripts?
 
@@ -213,14 +192,14 @@ The authors tend to identify themselves only by pseudonyms:
 •The Adobe Adept and Barnes & Noble scripts were created by i♥cabbages
 •The Amazon Mobipocket and eReader scripts were created by The Dark Reverser
 •The Amazon K4PC DRM/format was further decoded by Bart Simpson aka Skindle
-•The Amazon K4 Mobi tool was created by by some_updates, DiapDealer and mdlnx
+•The Amazon K4 Mobi tool was created by by some_updates, mdlnx and others
 •The Amazon Topaz DRM removal script was created by CMBDTC
 •The Amazon Topaz format conversion was created by some_updates, clarknova, and Bart Simpson
 •The DeDRM all-in-one AppleScript application was created by Apprentice Alf
 •The DeDRM all-in-one Python application was created by some_updates
-•The DeDRM all-in-one calibre plugins was created by Apprentice Alf, based on plugins created by DiapDealer
+•The DeDRM all-in-one calibre plugins was created by Apprentice Alf
 •The Scuolabooks tool was created by Hex
 •The Microsoft code was created by drs
 •The Apple DRM removal tool was created by Brahms
 
-Since the original versions of the scripts and programs were released, various people have helped to maintain and improve them, mainly some_updates, DiapDealer, Apprentice Alf, and Apprentice Harper.
+Since the original versions of the scripts and programs were released, various people have helped to maintain and improve them.
