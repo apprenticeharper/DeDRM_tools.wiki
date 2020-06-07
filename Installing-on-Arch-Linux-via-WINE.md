@@ -1,5 +1,9 @@
 Getting keys for ADE is hard with Linux. This script makes that process easier.
 
+1. Copy the text below and save it to a file: e.g. `adeinstaller.sh`
+1. Make the script runnable: `chmod 755 adeinstaller.sh`
+1. Run script: `./adeinstaller.sh`
+
 ```bash
 #!/bin/bash
 
