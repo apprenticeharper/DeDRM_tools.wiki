@@ -13,13 +13,15 @@ DeDRM doesn't work on books from or for a Kindle Fire. If you do not have an E-i
 > https://download.calibre-ebook.com/ `version` /calibre-64bit- `version` .msi<br>(E.g. ___`4.x.x`___ [5.x.x are currently not supported.])
 
 #### 3: Install DeDRM Plugin
-##### 1:- Download Latest Release From: [`apprenticeharper` / `DeDRM_tools` / __`releases`__](https://github.com/apprenticeharper/DeDRM_tools/releases)
-> (E.g. DeDRM_tools_`version`.zip)
+1. Download Latest Release From: [`apprenticeharper` / `DeDRM_tools` / __`releases`__](https://github.com/apprenticeharper/DeDRM_tools/releases)
+   > (E.g. DeDRM_tools_`version`.zip)
 
-##### 2:- Extract the above zip to find `DeDRM_Plugin.zip`
-##### 3:- Install
-1. Open Calibre
-2. `Preferences` > `Plugins` > `Load plugin from file` (Chose `DeDRM_Plugin.zip`)
+2. Extract the above zip to find `DeDRM_Plugin.zip`
+3. Install
+   1. Open Calibre
+   2. `Preferences` > `Plugins` > `Load plugin from file` (Chose `DeDRM_Plugin.zip`)
+4. Configure
+   TODO
 
 ## Remove DRM
 #### 1. Launch the installed desktop Kindle and login.
