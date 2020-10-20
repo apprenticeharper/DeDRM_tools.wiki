@@ -1,4 +1,7 @@
 ## Preparing
+
+DeDRM doesn't work on books from or for a Kindle Fire. If you do not have an E-ink Kindle, then you can use Kindle for PC or Mac.
+
 #### 1: Use Kindle for PC 1.26 or earlier.
 > Version `1.2.6` Exe Archive:  https://keybase.pub/koumaza/Archive/kindle-for-pc-1-26-55076.exe
 
