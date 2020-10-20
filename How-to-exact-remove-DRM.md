@@ -27,7 +27,7 @@ DeDRM doesn't work on books from or for a Kindle Fire. If you do not have an E-i
 >> Replace *** in your case.
 #### 3. Import the book Calibre
 > Drag-and-Drop, Import Wizard, etc..
->> DRM is removed when importing books to Calibre, not when converting to other formats.
+> DRM is removed when importing books to Calibre, not when converting to other formats.
 #### 4. This is the end of the procedure. Great for your hard work.
 ## With reference to
 1. From @ElleKayEm https://github.com/apprenticeharper/DeDRM_tools/issues/1328#issuecomment-712930550
