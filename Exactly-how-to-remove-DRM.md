@@ -3,6 +3,10 @@
 DeDRM doesn't work on books from or for a Kindle Fire. If you do not have an E-ink Kindle, then you can use Kindle for PC or Mac.
 
 #### 1: Use Kindle for PC 1.26 or earlier.
+
+TODO: The instructions here should possible be merged with those from this forum post:
+https://www.mobileread.com/forums/showthread.php?t=283371
+
 > Version `1.26` Exe Archive:  https://keybase.pub/koumaza/Archive/kindle-for-pc-1-26-55076.exe
 
 > However, 1.26 < 1.24, it may not work well with ___`Kindle Unlimited`___.
