@@ -16,10 +16,11 @@ DeDRM doesn't work on books from or for a Kindle Fire. If you do not have an E-i
 ##### 1:- Download Latest Release From: [`apprenticeharper` / `DeDRM_tools` / __`releases`__](https://github.com/apprenticeharper/DeDRM_tools/releases)
 > (E.g. DeDRM_tools_`version`.zip)
 
-##### 2:- Extract `DeDRM_Plugin.zip`
+##### 2:- Extract the above zip to find `DeDRM_Plugin.zip`
 ##### 3:- Install
 1. Open Calibre
 2. `Preferences` > `Plugins` > `Load plugin from file` (Chose `DeDRM_Plugin.zip`)
+
 ## Remove DRM
 #### 1. Launch the installed desktop Kindle and login.
 #### 2. Download the book for which you want to remove DRM. (Use Right-Click)
@@ -33,10 +34,10 @@ DeDRM doesn't work on books from or for a Kindle Fire. If you do not have an E-i
 1. From @ElleKayEm https://github.com/apprenticeharper/DeDRM_tools/issues/1328#issuecomment-712930550
 
 ## Troubleshooting
-TODO: List common problems users are reporting, try to explain or give fixes and workarounds.
+Some common problems users are reporting, with explanations, fixes or workarounds.
 1. Trying to install DeDRM 6.8.0 on Calibre 5
 1. Trying to install the whole DeDRM zipfile, instead of the plugin zipfile (can we document this better on the Releases page?)
 1. If a book that has been converted by DeDRM into Mobi/Epub will not load again in a Kindle device:
    1. Consider updating the Kindle firmware
-   2. Reset the Calibre Mobi/Epub output format options to defaults
-   3. Try converting to more Kindle-friendly formats like AZW or AZW3, instead of Mobi/Epub.
+   1. Reset the Calibre Mobi/Epub output format options to defaults
+   1. Try converting to more Kindle-friendly formats like AZW or AZW3, instead of Mobi/Epub.
