@@ -9,8 +9,11 @@ DeDRM doesn't work on books from or for a Kindle Fire. If you do not have an E-i
 > It is likely to work below 1.24.
 > (The 1.24 download link is dead. You can use 1.17 instead.)
 >> Version `1.17` Exe Archive: https://keybase.pub/koumaza/Archive/kindle-for-pc-1-17-44183.exe
+
 #### 2: Use Calibre 
 > https://download.calibre-ebook.com/ `version` /calibre-64bit- `version` .msi<br>(E.g. ___`4.x.x`___ [5.x.x are currently not supported.])
+
+On Mac or PC, Calibre with DeDRM needs to be installed on the same machine and user as Kindle for Mac or PC. Then DeDRM can automatically retrieve the Kindle's key.
 
 #### 3: Install DeDRM Plugin
 1. Download Latest Release From: [`apprenticeharper` / `DeDRM_tools` / __`releases`__](https://github.com/apprenticeharper/DeDRM_tools/releases)
@@ -21,7 +24,7 @@ DeDRM doesn't work on books from or for a Kindle Fire. If you do not have an E-i
    1. Open Calibre
    2. `Preferences` > `Plugins` > `Load plugin from file` (Chose `DeDRM_Plugin.zip`)
 4. Configure (For Calibre on Linux only)
-   If you are running Calibre on Linux, you'll have to add the Kindle for PC serial number to DeDRM, by running the kindlekey.py script. (TODO, detail exactly which scenarios require you to do this, and point to instructions on exactly how to do it.)
+   * If you are running Calibre on Linux, you'll have to add the Kindle for PC serial number to DeDRM, by running the kindlekey.py script. (TODO, detail or link to exactly how to do this.)
 
 ## Remove DRM
 #### 1. Launch the installed desktop Kindle and login.
