@@ -3,8 +3,12 @@
 DeDRM doesn't work on books from or for a Kindle Fire. If you do not have an E-ink Kindle, then you can use Kindle for PC or Mac.
 
 #### 1: Use Kindle for PC 1.26 or earlier.
-> Version `1.2.6` Exe Archive:  https://keybase.pub/koumaza/Archive/kindle-for-pc-1-26-55076.exe
+> Version `1.26` Exe Archive:  https://keybase.pub/koumaza/Archive/kindle-for-pc-1-26-55076.exe
 
+> However, 1.26 < 1.24, it may not work well with ___`Kindle Unlimited`___.
+> It is likely to work below 1.24.
+> (The 1.24 download link is dead. You can use 1.17 instead.)
+>> Version `1.17` Exe Archive: Will be upload
 #### 2: Use Calibre 
 > https://download.calibre-ebook.com/ `version` /calibre-64bit- `version` .msi<br>(E.g. ___`4.x.x`___ [5.x.x are currently not supported.])
 
