@@ -39,10 +39,6 @@ TODO: Make it easy for users to find an entry by looking for the symptom they wi
 
 1. Trying to install DeDRM 6.8.0 on Calibre 5. This does not work, please downgrade Calibre to the latest 4.x version.
 1. Trying to install the whole DeDRM zipfile, instead of the plugin zipfile (can we document this better on the Releases page?)
-1. If a book that has been converted by DeDRM into Mobi will not load again in a Kindle device:
-   1. Consider updating the Kindle firmware
-   1. Reset the Calibre Mobi output format options to defaults
-   1. Try converting to other formats like AZW or AZW3, instead of Mobi.
 
 ## With reference to
 1. From @ElleKayEm https://github.com/apprenticeharper/DeDRM_tools/issues/1328#issuecomment-712930550
