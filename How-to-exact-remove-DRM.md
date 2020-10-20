@@ -8,7 +8,7 @@ DeDRM doesn't work on books from or for a Kindle Fire. If you do not have an E-i
 > However, 1.26 < 1.24, it may not work well with ___`Kindle Unlimited`___.
 > It is likely to work below 1.24.
 > (The 1.24 download link is dead. You can use 1.17 instead.)
->> Version `1.17` Exe Archive: Will be upload
+>> Version `1.17` Exe Archive: https://keybase.pub/koumaza/Archive/kindle-for-pc-1-17-44183.exe
 #### 2: Use Calibre 
 > https://download.calibre-ebook.com/ `version` /calibre-64bit- `version` .msi<br>(E.g. ___`4.x.x`___ [5.x.x are currently not supported.])
 
