@@ -32,8 +32,6 @@ DeDRM doesn't work on books from or for a Kindle Fire. If you do not have an E-i
 > Drag-and-Drop, Import Wizard, etc..
 > DRM is removed when importing books to Calibre, not when converting to other formats.
 #### 4. This is the end of the procedure. Great for your hard work.
-## With reference to
-1. From @ElleKayEm https://github.com/apprenticeharper/DeDRM_tools/issues/1328#issuecomment-712930550
 
 ## Troubleshooting
 Some common problems users are reporting, with explanations, fixes or workarounds.
@@ -43,3 +41,6 @@ Some common problems users are reporting, with explanations, fixes or workaround
    1. Consider updating the Kindle firmware
    1. Reset the Calibre Mobi/Epub output format options to defaults
    1. Try converting to more Kindle-friendly formats like AZW or AZW3, instead of Mobi/Epub.
+
+## With reference to
+1. From @ElleKayEm https://github.com/apprenticeharper/DeDRM_tools/issues/1328#issuecomment-712930550
