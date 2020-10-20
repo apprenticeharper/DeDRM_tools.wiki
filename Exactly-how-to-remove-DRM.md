@@ -31,8 +31,8 @@ On Mac or PC, Calibre with DeDRM needs to be installed on the same machine and u
 #### 2. Download the book for which you want to remove DRM. (Use Right-Click)
 > It will be downloaded to `C:\Users\username\Documents\My Kindle Content\***\***.azw`
 >> Replace *** in your case.
-#### 3. Import the book Calibre
-> Drag-and-Drop, Import Wizard, etc..
+#### 3. Import the book into Calibre
+> Use any of the methods in the UI, Drag-and-Drop, or the Import Wizard, etc..
 > DRM is removed when importing books to Calibre, not when converting to other formats.
 #### 4. This is the end of the procedure. Good job on your hard work.
 
