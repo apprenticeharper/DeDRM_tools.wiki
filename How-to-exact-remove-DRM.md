@@ -26,3 +26,6 @@ DeDRM doesn't work on books from or for a Kindle Fire. If you do not have an E-i
 #### 4. This is the end of the procedure. Great for your hard work.
 ## With reference to
 1. From @ElleKayEm https://github.com/apprenticeharper/DeDRM_tools/issues/1328#issuecomment-712930550
+
+## Troubleshooting
+TODO: List common problems users are reporting, try to explain or give fixes and workarounds.
