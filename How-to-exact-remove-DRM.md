@@ -33,7 +33,7 @@ DeDRM doesn't work on books from or for a Kindle Fire. If you do not have an E-i
 
 ## Troubleshooting
 TODO: List common problems users are reporting, try to explain or give fixes and workarounds.
-1. Trying to install DeDRM 6.8.0 on Caliber 5
+1. Trying to install DeDRM 6.8.0 on Calibre 5
 1. Trying to install the whole DeDRM zipfile, instead of the plugin zipfile (can we document this better on the Releases page?)
 1. If a book that has been converted by DeDRM into Mobi/Epub will not load again in a Kindle device:
    1. Consider updating the Kindle firmware
