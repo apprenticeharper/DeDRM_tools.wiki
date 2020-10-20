@@ -20,8 +20,8 @@ DeDRM doesn't work on books from or for a Kindle Fire. If you do not have an E-i
 3. Install
    1. Open Calibre
    2. `Preferences` > `Plugins` > `Load plugin from file` (Chose `DeDRM_Plugin.zip`)
-4. Configure
-   TODO
+4. Configure (For Calibre on Linux only)
+   If you are running Calibre on Windows alongside your Kindle for PC, then DeDRM will automatically find the Kindle key it needs to remove the DRM. But if you are running Calibre on Linux, you'll have to add the Kindle for PC serial number to DeDRM, by running the kindlekey.py script. (TODO, detail exactly which scenarios require you to do this, and point to instructions on exactly how to do it.)
 
 ## Remove DRM
 #### 1. Launch the installed desktop Kindle and login.
