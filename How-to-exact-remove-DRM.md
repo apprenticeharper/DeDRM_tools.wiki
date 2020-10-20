@@ -1,0 +1,25 @@
+## Preparing
+#### 1: Use Kindle for PC 1.26 or earlier.
+> Version `1.2.6` Exe Archive:  https://keybase.pub/koumaza/Archive/kindle-for-pc-1-26-55076.exe
+
+#### 2: Use Calibre 
+> https://download.calibre-ebook.com/ `version` /calibre-64bit- `version` .msi<br>(E.g. ___`4.x.x`___ [5.x.x are currently not supported.])
+
+#### 3: Install DeDRM Plugin
+##### 1:- Download Latest Release From: [`apprenticeharper` / `DeDRM_tools` / __`releases`__](https://github.com/apprenticeharper/DeDRM_tools/releases)
+> (E.g. DeDRM_tools_`version`.zip)
+
+##### 2:- Extract `DeDRM_Plugin.zip`
+##### 3:- Install
+1. Open Calibre
+2. `Preferences` > `Plugins` > `Load plugin from file` (Chose `DeDRM_Plugin.zip`)
+## Remove DRM
+#### 1. Launch the installed desktop Kindle and login.
+#### 2. Download the book for which you want to remove DRM. (Use Right-Click)
+> It will be downloaded to `C:\Users\username\Documents\My Kindle Content\***\***.azw`
+>> Replace *** in your case.
+#### 3. The book import to Calibre
+> Drag-and-Drop, Import Wizard, etc..
+#### 4. This is the end of the procedure. Great for your hard work.
+## With reference to
+1. From @ElleKayEm https://github.com/apprenticeharper/DeDRM_tools/issues/1328#issuecomment-712930550
