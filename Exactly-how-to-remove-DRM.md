@@ -5,6 +5,9 @@ DeDRM works on books for:
 * older versions of Kindle for PC or Mac,
 * NetGalley in Adobe Digital Editions (ADE).
 
+It requires workarounds for:
+* Kindle Paperwhite: Instead of downloading books to the paperwhite as normal, instead choose that Paperwhite for "download & transfer via USB".
+
 It does not work on books from:
 * Kindle Fire,
 * Kindle for Android or iOS.
