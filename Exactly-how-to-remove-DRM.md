@@ -67,25 +67,19 @@ configuration (TODO, detail or link to exactly how to do this. Also, what to do 
 ## Remove DRM
 #### 1a. For Kindle
 
-| Launch Kindle for PC/Mac & login.
-| Download the book from which you want to remove DRM. (Use Right-Click)
-| It will be downloaded to `C:\Users\username\Documents\My Kindle Content\***\***.azw`
+> Launch Kindle for PC/Mac & login.  
+> Download the book from which you want to remove DRM. (Use Right-Click)  
+> It will be downloaded to `C:\Users\username\Documents\My Kindle Content\***\***.azw`
 
 #### 1b: For Adobe Digital Editions (ADE)
 
 Open the ACSM file downloaded from NetGalley in ADE, to get the Adobe DRM PDF/EPUB.
 
-#### 3. Import the book into Calibre
-> Use any of the methods in the UI, Drag-and-Drop, or the Import Wizard, etc..
+#### 2. Import the book into Calibre
+> Use any of the UI methods to import the book: Drag-and-drop, the import wizard, etc.  
 > Important: DRM is removed when *importing* books to Calibre, not when converting to other formats.
 
-#### 4. This is the end of the procedure. Good job on your hard work.
-
-## Troubleshooting
-Some common problems users are reporting:
-
-TODO: Make it easy for users to find an entry by looking for the symptom they will be observing.
-
+#### 3. This is the end of the process. Good job on your hard work & enjoy your book.
 
 
 ## With reference to
