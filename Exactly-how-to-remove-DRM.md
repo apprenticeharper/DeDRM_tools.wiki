@@ -34,10 +34,11 @@ Authorize ADE with an Adobe ID.
 
 #### 2: Install Calibre 
 
-Calibre and the DeDRM plugin need to be installed on the same machine (and user) as the book source (Kindle, or Adobe Digital Editions (ADE)), so that DeDRM can automatically retrieve the decryption key.
+On Windows or Mac, install Calibre and the DeDRM plugin on the same machine (and user) as the book source (Kindle, or Adobe Digital Editions (ADE)), so that DeDRM can automatically retrieve the decryption key. (Alternatively, you can install Calibre/DeDRM elsewhere, for example
+on Linux, and copy the Kindle key to DeDRM manually, see below.)
 
 * Calibre 4.x works with the current releases of DeDRM (up to 6.8.0)
-* Calibre 5.x does not work with DeDRM, until DeDRM 7.0.0 is released some time in the future.
+* Calibre 5.x does not work with DeDRM, until DeDRM 7.0.0 is released in the future.
 
 i.e. You must install Calibre v4.x to use DeDRM.
 
@@ -57,8 +58,11 @@ i.e. You must install Calibre v4.x to use DeDRM.
       * Check you are using the correct versions, re-read "Install Calibre" above.
       * Check you are selecting the correct zipfile, re-read this section.
 
-4. Configure (For Calibre on Linux only)
-   * If you are running Calibre on Linux, or on a different machine/user than your Kindle/ADE install, you'll have to get your Kindle for PC key, by running the kindlekey.py script and add this to the DeDRM plugin configuration. (TODO, detail or link to exactly how to do this.)
+4. Configure (Linux only)
+
+If you installed Calibre on Linux, or on a different machine/user than your Kindle for PC/Mac for other reasons,
+then get your Kindle for PC key, by running the kindlekey.py script. Add this key to the DeDRM plugin
+configuration (TODO, detail or link to exactly how to do this. Also, what to do for ADE?)
 
 ## Remove DRM
 #### 1a. For Kindle
