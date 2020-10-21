@@ -14,18 +14,19 @@ It does not work on books from:
 TODO: The instructions here should possible be merged with those from this forum post:
 https://www.mobileread.com/forums/showthread.php?t=283371
 
-You must use v1.26 or earlier:
+1. You must use Kindle v1.26 or earlier:
 
-> Version `1.26` Exe Archive:  https://keybase.pub/koumaza/Archive/kindle-for-pc-1-26-55076.exe
+   > Version `1.26` Exe Archive: https://keybase.pub/koumaza/Archive/kindle-for-pc-1-26-55076.exe
 
-However, with ___`Kindle Unlimited`___, you must use v1.24 or earlier.
+2. However, with ___`Kindle Unlimited`___, you must use v1.24 or earlier.
 
-> (The 1.24 download link is dead. You can use 1.17 instead.)  
-> Version `1.17` Exe Archive: https://keybase.pub/koumaza/Archive/kindle-for-pc-1-17-44183.exe
+   > (The 1.24 download link is dead. You can use 1.17 instead.)  
+   > Version `1.17` Exe Archive: https://keybase.pub/koumaza/Archive/kindle-for-pc-1-17-44183.exe
 
-Install, launch, and register this Kindle installation with your Amazon account credentials.
+3. Install, launch, and register this Kindle installation with your Amazon account credentials.
 
-Go into Kindle's settings, and disable the auto-update. Otherwise, when you exit the program, it will update to the latest version, which does not work with DeDRM.
+4. Go into Kindle's settings, and disable the auto-update. Otherwise, when you exit the program,
+   it will update to the latest version, which does not work with DeDRM.
 
 #### 1b: Books from Adobe Digital Editions (ADE)
 
