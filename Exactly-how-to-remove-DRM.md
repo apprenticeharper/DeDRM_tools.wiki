@@ -60,12 +60,11 @@ Calibre and the DeDRM plugin need to be installed on the same machine (and user)
 ## Remove DRM
 #### 1a. For Kindle
 
-> Launch Kindle for PC/Mac & login.
-> Download the book from which you want to remove DRM. (Use Right-Click)
-> It will be downloaded to `C:\Users\username\Documents\My Kindle Content\***\***.azw`
-> Replace *** in your case.
+| Launch Kindle for PC/Mac & login.
+| Download the book from which you want to remove DRM. (Use Right-Click)
+| It will be downloaded to `C:\Users\username\Documents\My Kindle Content\***\***.azw`
 
-#### 1b: For Adobe
+#### 1b: For Adobe Digital Editions (ADE)
 
 Open the ACSM file downloaded from NetGalley in ADE, to get the Adobe DRM PDF/EPUB.
 
