@@ -1,6 +1,8 @@
 ## Preparing
 
-DeDRM doesn't work on books from or for a Kindle Fire. If you do not have an E-ink Kindle, then you can use Kindle for PC or Mac.
+DeDRM doesn't work on books from or for a Kindle Fire. nor on Kindle books from Android or iOS.
+
+It does work on books for an E-ink Kindle, and books for older versions of Kindle for PC or Mac.
 
 #### 1: Use Kindle for PC 1.26 or earlier.
 
