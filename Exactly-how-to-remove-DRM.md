@@ -9,21 +9,23 @@ It does work on books for:
 * older versions of Kindle for PC or Mac,
 * NetGalley books in Adobe Digital Editions (ADE)
 
-#### 1a: If using Kindle for PC, use PC 1.26 or earlier.
+#### 1a: Books from Kindle for PC
 
 TODO: The instructions here should possible be merged with those from this forum post:
 https://www.mobileread.com/forums/showthread.php?t=283371
 
+You must use v1.26 or earlier:
+
 > Version `1.26` Exe Archive:  https://keybase.pub/koumaza/Archive/kindle-for-pc-1-26-55076.exe
 
-> However, 1.26 < 1.24, it may not work well with ___`Kindle Unlimited`___.
-> It is likely to work below 1.24.
+However, with ___`Kindle Unlimited`___, you must use v1.24 or earlier.
+
 > (The 1.24 download link is dead. You can use 1.17 instead.)
->> Version `1.17` Exe Archive: https://keybase.pub/koumaza/Archive/kindle-for-pc-1-17-44183.exe
+> Version `1.17` Exe Archive: https://keybase.pub/koumaza/Archive/kindle-for-pc-1-17-44183.exe
 
 And register this installation of Kindle with your Amazon account credentials.
 
-#### 1b: If using Adobe Digital Editions (ADE)
+#### 1b: Books from Adobe Digital Editions (ADE)
 
 Authorize ADE with an Adobe ID.
 
