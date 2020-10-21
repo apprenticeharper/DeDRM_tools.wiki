@@ -1,13 +1,13 @@
 ## Preparing
 
-DeDRM doesn't work on books from:
-* a Kindle Fire,
-* Kindle for Android or iOS.
-
-It does work on books for:
-* an E-ink Kindle,
+DeDRM works on books for:
+* E-ink Kindles,
 * older versions of Kindle for PC or Mac,
-* NetGalley books in Adobe Digital Editions (ADE)
+* NetGalley in Adobe Digital Editions (ADE).
+
+It does not work on books from:
+* Kindle Fire,
+* Kindle for Android or iOS.
 
 #### 1a: Books from Kindle for PC
 
