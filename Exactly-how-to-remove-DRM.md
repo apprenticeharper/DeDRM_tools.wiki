@@ -77,7 +77,7 @@ Open the ACSM file downloaded from NetGalley in ADE, to get the Adobe DRM PDF/EP
 
 #### 3. Import the book into Calibre
 > Use any of the methods in the UI, Drag-and-Drop, or the Import Wizard, etc..
-> Important: DRM is removed when importing books to Calibre, not when converting to other formats.
+> Important: DRM is removed when *importing* books to Calibre, not when converting to other formats.
 
 #### 4. This is the end of the procedure. Good job on your hard work.
 
