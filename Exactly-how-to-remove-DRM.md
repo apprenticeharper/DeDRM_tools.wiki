@@ -9,7 +9,7 @@ It does not work on books from:
 * Kindle Fire,
 * Kindle for Android or iOS.
 
-#### 1a: Books from Kindle for PC
+#### 1a: Books from Kindle for PC or Mac
 
 TODO: The instructions here should possible be merged with those from this forum post:
 https://www.mobileread.com/forums/showthread.php?t=283371
@@ -23,7 +23,9 @@ However, with ___`Kindle Unlimited`___, you must use v1.24 or earlier.
 > (The 1.24 download link is dead. You can use 1.17 instead.)
 > Version `1.17` Exe Archive: https://keybase.pub/koumaza/Archive/kindle-for-pc-1-17-44183.exe
 
-And register this installation of Kindle with your Amazon account credentials.
+Register this installation of Kindle with your Amazon account credentials.
+
+Go into settings, and disable the auto-update. Otherwise, when you exit the program, it will update to the latest version, which does not work with DeDRM.
 
 #### 1b: Books from Adobe Digital Editions (ADE)
 
