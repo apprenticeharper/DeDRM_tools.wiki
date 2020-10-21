@@ -60,9 +60,11 @@ i.e. You must install Calibre v4.x to use DeDRM.
 
 4. Configure (Linux only)
 
-If you installed Calibre on Linux, or on a different machine/user than your Kindle for PC/Mac for other reasons,
-then get your Kindle for PC key, by running the kindlekey.py script. Add this key to the DeDRM plugin
-configuration (TODO, detail or link to exactly how to do this. Also, what to do for ADE?)
+   If you installed Calibre on Linux, or on a different machine/user
+   than your Kindle for PC/Mac for other reasons, then get your Kindle
+   for PC key, by running the kindlekey.py script. Add this key to the
+   DeDRM plugin configuration (TODO, detail or link to exactly how to
+   do this. Also, what to do for ADE?)
 
 ## Remove DRM
 #### 1a. For Kindle
