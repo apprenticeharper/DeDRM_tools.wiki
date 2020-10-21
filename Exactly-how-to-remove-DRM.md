@@ -37,7 +37,7 @@ Authorize ADE with an Adobe ID.
 Calibre and the DeDRM plugin need to be installed on the same machine (and user) as the book source (Kindle, or Adobe Digital Editions (ADE)), so that DeDRM can automatically retrieve the decryption key.
 
 * Calibre 4.x works with the current releases of DeDRM (up to 6.8.0)
-* Calibre 5.x does not work with DeDRM, until the future DeDRM 7.0.0 release.
+* Calibre 5.x does not work with DeDRM, until DeDRM 7.0.0 is released some time in the future.
 
 i.e. You must install Calibre v4.x to use DeDRM.
 
