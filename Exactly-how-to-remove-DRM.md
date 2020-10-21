@@ -23,9 +23,9 @@ However, with ___`Kindle Unlimited`___, you must use v1.24 or earlier.
 > (The 1.24 download link is dead. You can use 1.17 instead.)  
 > Version `1.17` Exe Archive: https://keybase.pub/koumaza/Archive/kindle-for-pc-1-17-44183.exe
 
-Register this installation of Kindle with your Amazon account credentials.
+Install, launch, and register this Kindle installation with your Amazon account credentials.
 
-Go into settings, and disable the auto-update. Otherwise, when you exit the program, it will update to the latest version, which does not work with DeDRM.
+Go into Kindle's settings, and disable the auto-update. Otherwise, when you exit the program, it will update to the latest version, which does not work with DeDRM.
 
 #### 1b: Books from Adobe Digital Editions (ADE)
 
