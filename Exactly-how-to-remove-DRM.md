@@ -20,7 +20,7 @@ You must use v1.26 or earlier:
 
 However, with ___`Kindle Unlimited`___, you must use v1.24 or earlier.
 
-> (The 1.24 download link is dead. You can use 1.17 instead.)
+> (The 1.24 download link is dead. You can use 1.17 instead.)  
 > Version `1.17` Exe Archive: https://keybase.pub/koumaza/Archive/kindle-for-pc-1-17-44183.exe
 
 Register this installation of Kindle with your Amazon account credentials.
