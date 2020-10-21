@@ -30,7 +30,7 @@ https://www.mobileread.com/forums/showthread.php?t=283371
 
 #### 1b: Books from Adobe Digital Editions (ADE)
 
-Authorize ADE with an Adobe ID.
+Start ADE and go into the settings and choose "Authorize computer", and sign in with an Adobe ID.
 
 #### 2: Install Calibre 
 
