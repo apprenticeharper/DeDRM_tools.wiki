@@ -1,10 +1,12 @@
 ## Preparing
 ##### _DeDRM works on books for:_
-* E-ink Kindles,
+* older E-ink Kindles,
 * older versions of Kindle for PC or Mac,
-* NetGalley in Adobe Digital Editions (ADE).
+* Adobe Digital Editions 2.0.1.
 ##### _It requires workarounds for:_
-* Kindle Paperwhite: Instead of downloading books to the paperwhite as normal, instead choose that Paperwhite for "download & transfer via USB".
+* E-ink Kindles with firmware later than 5.6.5: Instead of downloading books to the device as normal, instead choose that device for "download & transfer via USB",
+* Kindle for PC or Mac later than version 1.26:  Disable KFX format downloads,
+* Barnes & Noble nookbooks:  If you do not already have your key, you will need to manually retrieve it: https://www.aricrenzo.com/2019-12-13-Liberate-Your-Nook-Ebooks/.
 ##### _It does not work on books from:_
 * Kindle Fire,
 * Kindle for Android or iOS.
@@ -13,11 +15,11 @@
 >TODO: The instructions here should possible be merged with those from this forum post:
 https://www.mobileread.com/forums/showthread.php?t=283371
 
-1. You must use Kindle v1.26 or earlier:
+1. For KFX format, you must use Kindle v1.26 or earlier:
 
    > Version `1.26` Exe Archive: https://keybase.pub/koumaza/Archive/kindle-for-pc-1-26-55076.exe
 
-2. However, with ___`Kindle Unlimited`___, you must use v1.24 or earlier.
+2. To disable KFX downloads by renaming renderer-test on Kindle for PC, use v1.24 or earlier (not necessary for 1.17).
 
    > (The 1.24 download link is dead. You can use 1.17 instead.)  
    > Version `1.17` Exe Archive: https://keybase.pub/koumaza/Archive/kindle-for-pc-1-17-44183.exe
@@ -82,7 +84,7 @@ Download the book from which you want to remove DRM. (Use Right-Click)
 
 #### 1b: For Adobe Digital Editions (ADE)
 
-Open the ACSM file downloaded from NetGalley in ADE, to get the Adobe DRM PDF/EPUB.
+Open the ACSM file in ADE, to get the Adobe DRM PDF/EPUB.
 
 #### 2. Import the book into Calibre
 > Use any of the UI methods to import the book: Drag-and-drop, the import wizard, etc.
