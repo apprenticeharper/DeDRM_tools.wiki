@@ -15,19 +15,21 @@
 >TODO: The instructions here should possible be merged with those from this forum post:
 https://www.mobileread.com/forums/showthread.php?t=283371
 
-If you want to use the KFX format, you must use Kindle v1.26 or earlier:
+First off, you must decide if you want to use the KFX format or not.
+
+* If you want to use the KFX format, you must use Kindle v1.26 or earlier:
    > Version `1.26` Exe Archive: https://keybase.pub/koumaza/Archive/kindle-for-pc-1-26-55076.exe
 
-To disable KFX downloads for Kindle for PC v1.30:
-* Download the lastest version of Kindle from Amazon
-* Install Kindle. The Kindle app will open automatically after installation. Go to Settings and disable atuomatic updates. Then immediately close it.
-* Go [here](https://www.mobileread.com/forums/showthread.php?p=4021279#post4021279) and download the attached zip file. Unzip it and double click on the `cmd` file. It will automatically open the Kindle app with KFX download disabled
-* Download any book from the Kindle app. It will be downloaded in the AZW3 format (not the KFX format)
+* To disable KFX downloads for Kindle for PC v1.30:
+  * Download the lastest version of Kindle from Amazon
+  * Install Kindle. The Kindle app will open automatically after installation. Go to Settings and disable atuomatic updates. Then immediately close it.
+  * Go [here](https://www.mobileread.com/forums/showthread.php?p=4021279#post4021279) and download the attached zip file. Unzip it and double click on the `cmd` file. It will automatically open the Kindle app with KFX download disabled
+  * Download any book from the Kindle app. It will be downloaded in the AZW3 format (not the KFX format)
 
-To disable KFX downloads for Kindle for PC v1.24 or earlier, rename renderer-test as described [here](https://www.mobileread.com/forums/showthread.php?t=283371). The last PC version in which KFX can be disabled using this method is 1.24.3 (51068).
+* To disable KFX downloads for Kindle for PC v1.24 or earlier, rename renderer-test as described [here](https://www.mobileread.com/forums/showthread.php?t=283371). The last PC version in which KFX can be disabled using this method is 1.24.3 (51068).
    > (The 1.24 download link is dead. You can use 1.17 instead.)  
 
-It is not necessary to do anything for Kindle for PC v1.17
+* To disable KFX downloads for Kindle for PC v1.17, it is not necessary to do anything, as it is disabled by default
    > Version `1.17` Exe Archive: https://keybase.pub/koumaza/Archive/kindle-for-pc-1-17-44183.exe
 
 3. Install, launch, and register this Kindle installation with your Amazon account credentials.
