@@ -39,7 +39,7 @@ case $option in
         curl -L http://www.voidspace.org.uk/python/pycrypto-2.6.1/pycrypto-2.6.1.win32-py2.7.exe -o /tmp/pycrypto.exe &>> log.txt
 
         mkdir -p "$wine_install/drive_c/dedrm_plugins/" &>> log.txt
-        curl -L https://raw.githubusercontent.com/apprenticeharper/DeDRM_tools/master/DeDRM_plugin/adobekey.py \
+        curl -L https://raw.githubusercontent.com/apprenticeharper/DeDRM_tools/Python2/DeDRM_plugin/adobekey.py \
         -o "$wine_install/drive_c/dedrm_plugins/adobekey.py" &>> log.txt
 
         wine /tmp/adeinstaller.exe &>> log.txt
