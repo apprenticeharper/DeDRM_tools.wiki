@@ -22,7 +22,7 @@ First off, you must decide if you want to use the KFX format or not.
 
 * To disable KFX downloads for Kindle for PC v1.30:
   * Download the lastest version of Kindle from Amazon
-  * Install Kindle. The Kindle app will open automatically after installation. Go to Settings and disable atuomatic updates. Then immediately close it.
+  * Install Kindle. The Kindle app will open automatically after installation. Go to Settings and disable automatic updates. Then immediately close it.
   * Go [here](https://www.mobileread.com/forums/showthread.php?p=4021279#post4021279) and download the attached zip file. Unzip it and double click on the `cmd` file. It will automatically open the Kindle app with KFX download disabled
   * Download any book from the Kindle app. It will be downloaded in the AZW3 format (not the KFX format)
 
