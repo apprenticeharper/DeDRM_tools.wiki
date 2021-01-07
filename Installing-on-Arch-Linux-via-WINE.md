@@ -10,6 +10,7 @@ set -eou pipefail
 
 wine_install="$HOME/.adewine/"
 export WINEPREFIX=$wine_install &>> log.txt
+export WINEARCH=win32  &>> log.txt
 
 echo "welcome to ade installer"
 echo "========================"
@@ -30,7 +31,7 @@ case $option in
         echo "installing dependencies, password is needed for pacman"
         sudo pacman -S wine winetricks lib32-gnutls |& tee -a log.txt
 
-        WINEARCH=win32 wineboot &>> log.txt
+        wineboot &>> log.txt
         winetricks -q corefonts &>> log.txt
         winetricks -q windowscodecs &>> log.txt
         winetricks -q dotnet35sp1 &>> log.txt
