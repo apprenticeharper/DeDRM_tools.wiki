@@ -10,7 +10,7 @@ set -eou pipefail
 
 wine_install="$HOME/.adewine/"
 export WINEPREFIX=$wine_install &>> log.txt
-export WINEARCH=win32  &>> log.txt
+export WINEARCH=win32 &>> log.txt
 
 echo "welcome to ade installer"
 echo "========================"
