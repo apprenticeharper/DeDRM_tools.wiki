@@ -6,6 +6,7 @@ Getting keys for ADE is hard with Linux. This script makes that process easier.
 
 ```bash
 #!/bin/bash
+set -eou pipefail
 
 wine_install="$HOME/.adewine/"
 export WINEPREFIX=$wine_install &>> log.txt
