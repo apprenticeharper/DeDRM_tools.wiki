@@ -27,12 +27,12 @@ First off, you must decide if you want to use the KFX format or not.
   * Download any book from the Kindle app. It will be downloaded in the AZW3 format (not the KFX format)
 
 * To disable KFX downloads for Kindle for PC v1.24 or earlier, rename renderer-test as described [here](https://www.mobileread.com/forums/showthread.php?t=283371). The last PC version in which KFX can be disabled using this method is 1.24.3 (51068).
-   > (The 1.24 download link is dead. You can use 1.17 instead.)  
+   > (The 1.24 download link is dead. You can use 1.17 instead.) 
 
 * To disable KFX downloads for Kindle for PC v1.17, it is not necessary to do anything, as it is disabled by default
    > Version `1.17` Exe Archive: https://keybase.pub/koumaza/Archive/kindle-for-pc-1-17-44183.exe
 
-3. Install, launch, and register this Kindle installation with your Amazon account credentials.
+3. Install, launch, and register this Kindle installation with your Amazon account credentials. For some reason, if you use kindle 1.17 you might not be able to login with your credential, if you have this issue, follow the fix in this tread : https://github.com/apprenticeharper/DeDRM_tools/issues/1345
 
 4. Go into Kindle's settings, and disable the auto-update. Otherwise, when you exit the program,
    it will update to the latest version, which does not work with DeDRM.
