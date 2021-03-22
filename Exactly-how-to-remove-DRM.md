@@ -51,8 +51,8 @@ You can install Calibre/DeDRM elsewhere
 ###### On Linux
 Copy the Kindle key to DeDRM manually, see below.)
 
-* Calibre 4.x works with the current releases of DeDRM (up to 6.8.0)
-* Calibre 5.x does not work with DeDRM, until DeDRM 7.0.0 is released in the future.
+* Calibre 4.x works with the current releases of DeDRM (up to [6.8.0](https://github.com/apprenticeharper/DeDRM_tools/tree/v6.8.0))
+* Calibre 5.x or later should use [release 7.0.0b2](https://github.com/apprenticeharper/DeDRM_tools/tree/v7.0.0b2) or later
 
 i.e. You must install Calibre v4.x to use DeDRM.
 
