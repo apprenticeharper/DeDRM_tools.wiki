@@ -47,7 +47,9 @@ First off, you must decide if you want to use the KFX format or not.
 Start ADE and go into the settings and choose "Authorize computer", and sign in with an Adobe ID.
 
 ### 2: Install Calibre 
-If you are using Windows or Mac, it's preferable to install Calibre and the DeDRM plugin on the same machine (and user) as the book source (Kindle, or Adobe Digital Editions (ADE)), so that DeDRM can automatically retrieve the decryption key. Otherwise you will have to configure the key manually (step 4, see below).
+It's preferable to install Calibre and the DeDRM plugin on the same machine (and user) as the book source (Kindle, or Adobe Digital Editions (ADE)), so that DeDRM can automatically retrieve the decryption key. Otherwise you will have to configure the key manually (step 4, see below).
+
+> Note: Automatic key extraction on Linux is experimental and might fail.
 
 Go to https://calibre-ebook.com/download for Calibre. Use version 5.x for the current DeDRM plugin (7.x).
 
@@ -67,7 +69,11 @@ Go to https://calibre-ebook.com/download for Calibre. Use version 5.x for the cu
    4. Optionally, also install the `Obok_Plugin.zip`. This handles a different type of DRM.
 
 ### 4: Configure keys
-If Calibre is installed on Linux, or if it's not installed on the machine running Kindle or ADE, you will need to provide the dencryption keys manually. Open the configuration interface from Calibre:  `Preferences` > `Plugins` > (Find the DeDRM plugin by searching; use `Show only user installed plugins`) > `Customize Plugins`
+If Calibre is not installed on the machine running Kindle or ADE, you will need to provide the dencryption keys manually. Open the configuration interface from Calibre:  `Preferences` > `Plugins` > (Find the DeDRM plugin by searching; use `Show only user installed plugins`) > `Customize Plugins`.
+
+If you are using Linux, Calibre will try to extract the keys from your [Wine](https://en.wikipedia.org/wiki/Wine_(software)) environment; if you have installed Kindle or ADE there, it *should* be able to find it. If you do end up having many Wine environments (`WINEPREFIX`es) on your computer, you still need to go into the key configuration dialogs for Kindle and ADE and provide the exact `WINEPREFIX` where you have installed the software.
+
+> If you are seeing an `Unable to find python3 executable in WINEPREFIX` error message, it means you need to put a Python3 for Windows in that WINEPREFIX. Just run a Python installer in that WINEPREFIX.
 
 The tools for extracting keys are found in the [`Other_Tools/DRM_Key_Scripts`](https://github.com/apprenticeharper/DeDRM_tools/tree/master/Other_Tools/DRM_Key_Scripts) directory in the source code. You will need to download the **source code** tar gz or zip from the release page mentioned above. Alternatively, you can download individual files on the GitHub webpage using the "Raw" button.
 
