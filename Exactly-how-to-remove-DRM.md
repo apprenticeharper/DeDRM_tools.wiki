@@ -86,12 +86,12 @@ Open the scripts with a plain text editor to see instructions on how to use them
 * Open the ACSM file in ADE, to get the Adobe DRM PDF/EPUB.
 * Right click the book to show it in the file explorer.
 
-#### 2. Import the book into Calibre
+### 2. Import the book into Calibre
 Just use any of the UI methods to import the book: Drag-and-drop, the import wizard, etc.
 
 **Important:** DRM is removed when *importing* books to Calibre, not when converting to other formats.
 
-#### 3. This is the end of the process. Good job on your hard work & enjoy your book.
+### 3. This is the end of the process. Good job on your hard work & enjoy your book.
 
 ## With reference to
 1. From @ElleKayEm https://github.com/apprenticeharper/DeDRM_tools/issues/1328#issuecomment-712930550
