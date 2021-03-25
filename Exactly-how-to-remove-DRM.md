@@ -71,13 +71,17 @@ Go to https://calibre-ebook.com/download for Calibre. Use version 5.x for the cu
 ### 4: Configure keys
 If Calibre is not installed on the machine running Kindle or ADE, you will need to provide the dencryption keys manually. Open the configuration interface from Calibre:  `Preferences` > `Plugins` > (Find the DeDRM plugin by searching; use `Show only user installed plugins`) > `Customize Plugins`.
 
+#### Linux Key auto-extraction
 If you are using Linux, Calibre will try to extract the keys from your [Wine](https://en.wikipedia.org/wiki/Wine_(software)) environment; if you have installed Kindle or ADE there, it *should* be able to find it. If you do end up having many Wine environments (`WINEPREFIX`es) on your computer, you still need to go into the key configuration dialogs for Kindle and ADE and provide the exact `WINEPREFIX` where you have installed the software.
 
 > If you are seeing an `Unable to find python3 executable in WINEPREFIX` error message, it means you need to install Python3 for Windows in that WINEPREFIX.
 
+#### Manual key copying
 The tools for extracting keys are found in the [`Other_Tools/DRM_Key_Scripts`](https://github.com/apprenticeharper/DeDRM_tools/tree/master/Other_Tools/DRM_Key_Scripts) directory in the source code. You will need to download the **source code** tar gz or zip from the release page mentioned above. Alternatively, you can download individual files on the GitHub webpage using the "Raw" button.
 
 Open the scripts with a plain text editor to see instructions on how to use them. The plugin's built-in help link will also give you some ideas.
+
+After you have the key, copy the key from the computer you are extracting from and send it to the computer where Calibre is installed. Import it there using the key configuration dialogs.
 
 ## Removing DRM
 
