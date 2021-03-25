@@ -4,6 +4,8 @@ Getting keys for ADE is hard with Linux. This script makes that process easier.
 1. Make the script runnable: `chmod 755 adeinstaller.sh`
 1. Run script: `./adeinstaller.sh`
 
+(This script essentially helps you run `adobekey.py` in a Python running in WINE. It's a mouthful.)
+
 ```bash
 #!/bin/bash
 set -eou pipefail
