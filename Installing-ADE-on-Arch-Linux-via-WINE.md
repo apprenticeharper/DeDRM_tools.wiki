@@ -49,8 +49,8 @@ case $option in
         wine /tmp/adeinstaller.exe &>> log.txt
         wine /tmp/pycrypto.exe &>> log.txt
 
-        echo "put the following alias into your profile if you'd like a shortcut to start ade"
-        echo "alias adestart=\"WINEPREFIX=$wine_install $wine_install/drive_c/Program\\ Files/Adobe/Adobe\\ Digital\\ Editions\\ 2.0/DigitalEditions.exe > /dev/null 2>&1 &\""
+        echo "put the following function into your profile if you'd like a shortcut to start ade"
+        printf 'adestart(){ WINEPREFIX=%q wine %q "$@" >/dev/null 2>&1 & }\n' "$wine_install" "$wine_install/drive_c/Program Files/Adobe Digital Editions 2.0/DigitalEditions.exe"
         ;;
     "2")
         echo "please make sure you have setup ade correctly or else this scripts will fail"
