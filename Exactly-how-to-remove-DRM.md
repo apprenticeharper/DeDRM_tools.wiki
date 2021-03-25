@@ -71,7 +71,7 @@ If Calibre is installed on Linux, or if it's not installed on the machine runnin
 
 The tools for extracting keys are found in the [`Other_Tools/DRM_Key_Scripts`](https://github.com/apprenticeharper/DeDRM_tools/tree/master/Other_Tools/DRM_Key_Scripts) directory in the source code. You will need to download the **source code** tar gz or zip from the release page mentioned above. Alternatively, you can download individual files on the GitHub webpage using the "Raw" button.
 
-Open the scripts with a plain text editor to see instructions on how to use them.
+Open the scripts with a plain text editor to see instructions on how to use them. The plugin's built-in help link will also give you some ideas.
 
 ## Removing DRM
 
