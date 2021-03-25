@@ -1,19 +1,24 @@
 ## Preparing
-##### _DeDRM works on books for:_
+___DeDRM works on books for:___
 * older E-ink Kindles,
 * older versions of Kindle for PC or Mac,
 * Adobe Digital Editions 2.0.1.
-##### _It requires workarounds for:_
+
+___It requires workarounds for:___
 * E-ink Kindles with firmware later than 5.6.5: Instead of downloading books to the device as normal, instead choose that device for "download & transfer via USB",
 * Kindle for PC or Mac later than version 1.26:  Disable KFX format downloads,
 * Barnes & Noble nookbooks:  If you do not already have your key, you will need to manually retrieve it: https://www.aricrenzo.com/2019-12-13-Liberate-Your-Nook-Ebooks/.
-##### _It does not work on books from:_
+
+___It does_ not _work on books from:___
 * Kindle Fire,
 * Kindle for Android or iOS.
 
-#### 1a: Books from Kindle for PC or Mac
+### 1. Setting up your book stores
+#### 1a: Kindle for PC or Mac
 >TODO: The instructions here should possible be merged with those from this forum post:
-https://www.mobileread.com/forums/showthread.php?t=283371
+>https://www.mobileread.com/forums/showthread.php?t=283371
+>
+>The forum post contains information on mac installer filenames and more.
 
 First off, you must decide if you want to use the KFX format or not.
 
@@ -37,28 +42,16 @@ First off, you must decide if you want to use the KFX format or not.
 4. Go into Kindle's settings, and disable the auto-update. Otherwise, when you exit the program,
    it will update to the latest version, which does not work with DeDRM.
 
-#### 1b: Books from Adobe Digital Editions (ADE)
+#### 1b: Adobe Digital Editions (ADE)
 
 Start ADE and go into the settings and choose "Authorize computer", and sign in with an Adobe ID.
 
-#### 2: Install Calibre 
+### 2: Install Calibre 
+If you are using Windows or Mac, it's preferable to install Calibre and the DeDRM plugin on the same machine (and user) as the book source (Kindle, or Adobe Digital Editions (ADE)), so that DeDRM can automatically retrieve the decryption key. Otherwise you will have to configure the key manually (step 4, see below).
 
-##### On Windows or Mac
-Install Calibre and the DeDRM plugin on the same machine (and user) as the book source (Kindle, or Adobe Digital Editions (ADE)),
->so that DeDRM can automatically retrieve the decryption key.
-##### Alternatively
-You can install Calibre/DeDRM elsewhere
-###### On Linux
-Copy the Kindle key to DeDRM manually, see below.)
+Go to https://calibre-ebook.com/download for Calibre. Use version 5.x for the current DeDRM plugin (7.x).
 
-* Calibre 4.x works with the current releases of DeDRM (up to [6.8.0](https://github.com/apprenticeharper/DeDRM_tools/tree/v6.8.0))
-* Calibre 5.x or later should use [release 7.0.0b2](https://github.com/apprenticeharper/DeDRM_tools/tree/v7.0.0b2) or later
-
-i.e. You must install Calibre v4.x to use DeDRM.
-
-> https://calibre-ebook.com/download
-
-#### 3: Install DeDRM Plugin
+### 3: Install DeDRM Plugin
 1. Download Latest Release From: [`apprenticeharper` / `DeDRM_tools` / __`releases`__](https://github.com/apprenticeharper/DeDRM_tools/releases)
    > (E.g. `DeDRM_tools_{version}.zip`)
 
@@ -71,36 +64,34 @@ i.e. You must install Calibre v4.x to use DeDRM.
       If this produces an long error message:
       * Check you are using the correct versions, re-read "Install Calibre" above.
       * Check you are selecting the correct zipfile, re-read this section.
+   4. Optionally, also install the `Obok_Plugin.zip`. This handles a different type of DRM.
 
-4. Configure (Linux only)
+### 4: Configure keys
+If Calibre is installed on Linux, or if it's not installed on the machine running Kindle or ADE, you will need to provide the dencryption keys manually.
 
-##### If you installed Calibre on Linux or different machine/user
-Than your Kindle for PC/Mac for other reasons, then get your Kindle.
-###### For PC key
-1. By running the `kindlekey.py` script.
-2. Add this key to the DeDRM plugin configuration.
+The tools for extracting keys are found in the [`Other_Tools/DRM_Key_Scripts`](https://github.com/apprenticeharper/DeDRM_tools/tree/master/Other_Tools/DRM_Key_Scripts) directory in the source code. You will need to download the **source code** tar gz or zip from the release page mentioned above. Alternatively, you can download individual files on the GitHub webpage using the "Raw" button.
 
->(__TODO:__ detail or link to exactly how to do this. Also, what to do for ADE?)
+Open the scripts with a plain text editor to see instructions on how to use them.
 
-## Remove DRM
-#### 1a. For Kindle
+## Removing DRM
 
-> Launch Kindle for PC/Mac & login.
-  
-Download the book from which you want to remove DRM. (Use Right-Click)  
-> It will be downloaded to `C:\Users\username\Documents\My Kindle Content\***\***.azw`
+### 1. Getting the files
+#### 1a. From Kindle
 
-#### 1b: For Adobe Digital Editions (ADE)
+* Launch Kindle for PC/Mac & login.
+* Download the book from which you want to remove DRM (Use Right-Click). It will be downloaded to `C:\Users\username\Documents\My Kindle Content\***\***.azw`
 
-Open the ACSM file in ADE, to get the Adobe DRM PDF/EPUB.
+#### 1b: From Adobe Digital Editions (ADE)
+
+* Open the ACSM file in ADE, to get the Adobe DRM PDF/EPUB.
+* Right click the book to show it in the file explorer.
 
 #### 2. Import the book into Calibre
-> Use any of the UI methods to import the book: Drag-and-drop, the import wizard, etc.
+Just use any of the UI methods to import the book: Drag-and-drop, the import wizard, etc.
 
-> **Important:** DRM is removed when *importing* books to Calibre, not when converting to other formats.
+**Important:** DRM is removed when *importing* books to Calibre, not when converting to other formats.
 
 #### 3. This is the end of the process. Good job on your hard work & enjoy your book.
-
 
 ## With reference to
 1. From @ElleKayEm https://github.com/apprenticeharper/DeDRM_tools/issues/1328#issuecomment-712930550
