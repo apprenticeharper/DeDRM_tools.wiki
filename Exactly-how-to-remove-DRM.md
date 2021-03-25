@@ -67,7 +67,7 @@ Go to https://calibre-ebook.com/download for Calibre. Use version 5.x for the cu
    4. Optionally, also install the `Obok_Plugin.zip`. This handles a different type of DRM.
 
 ### 4: Configure keys
-If Calibre is installed on Linux, or if it's not installed on the machine running Kindle or ADE, you will need to provide the dencryption keys manually. Open the configuration interface from Calibre:  `Preferences` > `Plugins` > (Find the DeDRM plugin by searching; use`Show only user installed plugins`) > `Customize Plugins`
+If Calibre is installed on Linux, or if it's not installed on the machine running Kindle or ADE, you will need to provide the dencryption keys manually. Open the configuration interface from Calibre:  `Preferences` > `Plugins` > (Find the DeDRM plugin by searching; use `Show only user installed plugins`) > `Customize Plugins`
 
 The tools for extracting keys are found in the [`Other_Tools/DRM_Key_Scripts`](https://github.com/apprenticeharper/DeDRM_tools/tree/master/Other_Tools/DRM_Key_Scripts) directory in the source code. You will need to download the **source code** tar gz or zip from the release page mentioned above. Alternatively, you can download individual files on the GitHub webpage using the "Raw" button.
 
