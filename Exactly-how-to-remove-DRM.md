@@ -73,7 +73,7 @@ If Calibre is not installed on the machine running Kindle or ADE, you will need 
 
 If you are using Linux, Calibre will try to extract the keys from your [Wine](https://en.wikipedia.org/wiki/Wine_(software)) environment; if you have installed Kindle or ADE there, it *should* be able to find it. If you do end up having many Wine environments (`WINEPREFIX`es) on your computer, you still need to go into the key configuration dialogs for Kindle and ADE and provide the exact `WINEPREFIX` where you have installed the software.
 
-> If you are seeing an `Unable to find python3 executable in WINEPREFIX` error message, it means you need to put a Python3 for Windows in that WINEPREFIX. Just run a Python installer in that WINEPREFIX.
+> If you are seeing an `Unable to find python3 executable in WINEPREFIX` error message, it means you need to install Python3 for Windows in that WINEPREFIX.
 
 The tools for extracting keys are found in the [`Other_Tools/DRM_Key_Scripts`](https://github.com/apprenticeharper/DeDRM_tools/tree/master/Other_Tools/DRM_Key_Scripts) directory in the source code. You will need to download the **source code** tar gz or zip from the release page mentioned above. Alternatively, you can download individual files on the GitHub webpage using the "Raw" button.
 
