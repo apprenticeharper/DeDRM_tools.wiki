@@ -6,6 +6,10 @@ Getting keys for ADE is hard with Linux. This script makes that process easier.
 
 (This script essentially helps you run `adobekey.py` in a Python running in WINE to extract the key. It's a mouthful.)
 
+**TODO:**
+* The python27 is outdated and the script path needs to be updated
+* The script may not be needed at all since there is a WINEPREIX extraction system
+
 ```bash
 #!/bin/bash
 set -eou pipefail
