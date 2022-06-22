@@ -1,3 +1,4 @@
+```
 #!/bin/bash
 set -eou pipefail
 
@@ -67,3 +68,4 @@ case $option in
 esac
 
 exit 0
+```
