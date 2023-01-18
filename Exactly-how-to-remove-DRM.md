@@ -1,4 +1,4 @@
-USE THIS FORK INSTEAD:
+# USE THIS FORK INSTEAD:
 
 https://github.com/nodrm/DeDRM_tools
 
