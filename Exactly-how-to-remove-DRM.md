@@ -1,3 +1,8 @@
+USE THIS FORK INSTEAD:
+
+https://github.com/nodrm/DeDRM_tools
+
+
 ## Preparing
 ___DeDRM works on books for:___
 * older E-ink Kindles,
